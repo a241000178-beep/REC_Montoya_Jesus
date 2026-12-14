@@ -1,1 +1,28 @@
+@startuml U2_ASIS
+title Proceso Actual (AS-IS): Atención de Incidencias de Infraestructura
 
+|Usuario (Reportante)|
+start
+:Detecta falla en luminaria, mobiliario o sanitario;
+:Reporta la falla verbalmente o por mensaje informal;
+
+|Encargado / Recepción|
+:Recibe el reporte sin registro formal;
+if (¿Recuerda o anota el reporte?) then (No)
+  :El reporte se olvida o se pierde;
+  stop
+else (Sí)
+  :Avisa de palabra o mensaje al personal disponible;
+endif
+
+|Personal de Mantenimiento|
+:Recibe aviso informal (sin prioridad ni historial);
+:Acude al lugar a revisar la falla;
+if (¿Otro técnico ya lo estaba atendiendo?) then (Sí)
+  :Se duplica el esfuerzo y tiempo perdido;
+else (No)
+  :Realiza la reparación de la falla;
+endif
+:Termina el trabajo sin confirmar ni notificar cierre;
+stop
+@enduml
