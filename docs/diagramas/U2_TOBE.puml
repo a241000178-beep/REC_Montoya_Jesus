@@ -1,0 +1,36 @@
+@startuml U2_TOBE
+title Proceso Mejorado (TO-BE): Atención de Incidencias de Infraestructura
+
+|Usuario (Reportante)|
+start
+:Detecta falla en infraestructura;
+:Registra incidencia en el sistema (ubicación y descripción);
+
+|Sistema de Incidencias|
+:Valida que no exista un reporte abierto en la misma ubicación;
+if (¿Ya existe reporte abierto?) then (Sí)
+  :Notifica al usuario que la falla ya está en atención;
+  stop
+else (No)
+  :Genera folio único y asigna estado "Abierto";
+endif
+
+|Coordinador de Mantenimiento|
+:Revisa reporte, asigna prioridad y técnico responsable;
+
+|Técnico de Mantenimiento|
+:Recibe notificación y cambia estado a "En Proceso";
+:Atiende y repara la incidencia física;
+:Registra evidencia de reparación en el sistema;
+
+|Usuario (Reportante)|
+:Verifica que la falla fue solucionada;
+if (¿Confirma atención satisfactoria?) then (No)
+  :Rechaza cierre y devuelve a "En Proceso";
+  detach
+else (Sí)
+  |Sistema de Incidencias|
+  :Cambia estado final a "Cerrado" y guarda historial;
+  stop
+endif
+@enduml
