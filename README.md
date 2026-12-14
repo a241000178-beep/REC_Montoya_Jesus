@@ -9,12 +9,15 @@ La solución busca facilitar el control de los reportes, evitar registros duplic
 2. Autor y unidades asignadas
 
 Nombre: Jesus Antonio Montoya Alvarado.
+
 Unidades: U1, U2, U3, U4 y U5.
 
 4. Seguimiento
 
 Trello: https://trello.com/invite/b/6b1ff3aea6297d8029552227/ATTI9eba40239f7408f0273cf67ba2eee5d016432202/recmontoyajesus.
+
 Rama de integración: rec-integracion.
+
 Rama personal: rec-Montoya-Jesus.
 PR personal:.
 
