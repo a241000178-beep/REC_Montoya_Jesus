@@ -1,0 +1,34 @@
+@startuml U4_Clases
+title Diagrama de Clases - Atención de Incidencias
+
+class Usuario {
+  - idUsuario: int
+  - nombre: String
+  - rol: String
+  + reportarIncidencia(): void
+  + confirmarAtencion(): boolean
+}
+
+class Incidencia {
+  - folio: String
+  - tipo: String
+  - ubicacion: String
+  - descripcion: String
+  - prioridad: String
+  - estado: String
+  - confirmada: boolean
+  + validarDuplicidad(): boolean
+  + cambiarEstado(nuevoEstado: String): void
+}
+
+class Tecnico {
+  - idTecnico: int
+  - nombre: String
+  - especialidad: String
+  + atenderIncidencia(): void
+  + registrarEvidencia(): void
+}
+
+Usuario "1" -- "0..*" Incidencia : registra >
+Tecnico "1" -- "0..*" Incidencia : atiende >
+@enduml

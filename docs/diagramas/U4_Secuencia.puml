@@ -1,0 +1,27 @@
+@startuml U4_Secuencia
+title Diagrama de Secuencia - Cierre de Incidencia
+
+actor "Usuario Reportante" as Usuario
+participant "Sistema Incidencias" as Sistema
+database "Base de Datos" as BD
+
+Usuario -> Sistema : solicitarCierre(folio)
+activate Sistema
+
+Sistema -> BD : consultarConfirmacion(folio)
+activate BD
+BD --> Sistema : estadoConfirmacion
+deactivate BD
+
+alt Confirmación registrada (true)
+  Sistema -> BD : actualizarEstado(folio, "Cerrado")
+  activate BD
+  BD --> Sistema : registroActualizado
+  deactivate BD
+  Sistema --> Usuario : mostrarMensaje("Incidencia cerrada correctamente")
+else Sin confirmación (false)
+  Sistema --> Usuario : mostrarError("Debe confirmar la atención antes de cerrar")
+end
+
+deactivate Sistema
+@enduml
