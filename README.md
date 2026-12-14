@@ -21,6 +21,7 @@ Trello: https://trello.com/invite/b/6b1ff3aea6297d8029552227/ATTI9eba40239f7408f
 Rama de integración: rec-integracion.
 
 Rama personal: rec-Montoya-Jesus.
+
 PR personal:.
 
 5. Estado y pendientes
@@ -44,5 +45,7 @@ Implementar el registro de reportes.
 Crear categorías para clasificar las fallas.
 
 Implementar un mecanismo para evitar reportes duplicados.
+
 Incorporar estados para identificar las incidencias pendientes, en proceso y resueltas.
+
 Realizar pruebas de funcionamiento.
