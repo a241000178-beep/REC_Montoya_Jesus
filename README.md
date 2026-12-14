@@ -12,6 +12,8 @@ Nombre: Jesus Antonio Montoya Alvarado.
 
 Unidades: U1, U2, U3, U4 y U5.
 
+3. Evidencias
+
 4. Seguimiento
 
 Trello: https://trello.com/invite/b/6b1ff3aea6297d8029552227/ATTI9eba40239f7408f0273cf67ba2eee5d016432202/recmontoyajesus.
@@ -24,15 +26,23 @@ PR personal:.
 5. Estado y pendientes
 
 Estado actual:
+
 Identificación del problema relacionado con los reportes de infraestructura.
+
 Definición del objetivo principal del sistema.
+
 Identificación de los tipos de incidencias: luminarias, mobiliario y sanitarios.
+
 Planeación del proceso de registro y seguimiento de reportes.
 
 Pendientes:
+
 Diseñar la interfaz para registrar incidencias.
+
 Implementar el registro de reportes.
+
 Crear categorías para clasificar las fallas.
+
 Implementar un mecanismo para evitar reportes duplicados.
 Incorporar estados para identificar las incidencias pendientes, en proceso y resueltas.
 Realizar pruebas de funcionamiento.
